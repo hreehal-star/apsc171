@@ -41,3 +41,6 @@ Tutorials covered so far:
 <a href="/apsc171/solutions/APSC171_TUT_10.pdf" target="_blank" rel="noopener noreferrer">Week 10 Tutorial</a> <br>
 <a href="/apsc171/solutions/APSC171_Tutorial_10_Sol.pdf" target="_blank" rel="noopener noreferrer">Week 10 Tutorial Solutions</a><br>
 <a href="/apsc171/solutions/APSC171_Note_on_Complex_Numbers.pdf" target="_blank" rel="noopener noreferrer">A Note on Complex Numbers</a><br><br>
+
+<a href="/apsc171/solutions/APSC171_TUT_11.pdf" target="_blank" rel="noopener noreferrer">Week 11 Tutorial</a> <br>
+<a href="/apsc171/solutions/APSC171_Tutorial_11_Sol.pdf" target="_blank" rel="noopener noreferrer">Week 11 Tutorial Solutions</a><br><br>
