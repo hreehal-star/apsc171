@@ -37,6 +37,7 @@ export default defineConfig({
             { text: 'Week 8 - Integration by Parts and Substitution', link: '/notes/week-08.md' },
             { text: 'Week 9 - Integrals for Volume and Work; Partial Fractions', link: '/notes/week-09.md' },
             { text: 'Week 10 - Differential Equations and Complex Numbers', link: '/notes/week-10.md' },
+            { text: 'Week 11 - Complex Exponentials and Spring/Mass Systems', link: '/notes/week-11.md' },
           ],
         },
       ],

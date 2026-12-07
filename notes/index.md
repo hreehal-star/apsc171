@@ -12,3 +12,4 @@ Weekly notes to be updated throughout the semester
 - [Week 8 - Integration by Parts and Substitution](/notes/week-08)
 - [Week 9 - Integrals for Volume and Work; Partial Fractions](/notes/week-09)
 - [Week 10 - Differential Equations and Complex Numbers](/notes/week-10)
+- [Week 11 - Complex Exponentials and Spring/Mass Systems](/notes/week-11)
